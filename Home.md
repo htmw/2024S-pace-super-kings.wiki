@@ -29,13 +29,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 </table>
 
 ***
-
-## Project Design
-
-
-An overview of how you are going to implement this project goes here
-
-***
+## Technologies
 
 <!-- AWS -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
@@ -58,33 +52,25 @@ An overview of how you are going to implement this project goes here
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="120" height="120"/>&nbsp;
 
 
-
-## CS691 - Fall 2022 Deliverables
+## CS691 - Fall 2024 Deliverables
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-
-
-### Sprint Burndown Charts and Completed Tasks
-
-1. [Sprint 1 Completed Tasks]()
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/CS691%20CRN21669%20%20InvestMate.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
 
 
-## Additional Project Artifacts
-
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/1.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/2.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
