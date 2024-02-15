@@ -1,4 +1,4 @@
-# Project Name - Pace University Capstone Project
+# InvestMate - Pace University Capstone Project
 
 ***
 
