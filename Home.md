@@ -12,15 +12,20 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/1.jpeg" width="250"><br />
+      Venkatesh Nidumukkala<br />Project Manager
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/2.jpeg" width="250"><br />
+      Uma Maheshwari Bichinepally<br />Developer
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/3.jpeg" width="250"><br />
+      Kilaru Mani Chandana<br />Developer
+    </td>
   </tr>
-  <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
-  </tr>
+  <!-- Add more rows and cells as needed -->
 </table>
 
 ***
