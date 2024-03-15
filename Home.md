@@ -45,28 +45,15 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 </table>
 
 ***
-## Technologies
-
-<!-- AWS -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-
-<!-- Docker -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="120" height="120"/>&nbsp;
-
-<!-- Node.js -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" title="Node.js" alt="Node.js" width="120" height="120"/>&nbsp;
-
-<!-- React -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Scikit-learn (Placeholder)" alt="Scikit-learn (Placeholder)" width="120" height="120"/>&nbsp;
-
-<!-- Tailwind CSS -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="120" height="120"/>&nbsp;
-
-<!-- MongoDB -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="120" height="120"/>&nbsp;
-
+| Technology        | Logo                                                                                                                                                               |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AWS               | ![AWS Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg "AWS")                                    |
+| Docker            | ![Docker Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg "Docker")                                                    |
+| Node.js           | ![Node.js Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg "Node.js")                                                  |
+| React             | ![React Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg "React")                                                        |
+| Python (Placeholder for Scikit-learn) | ![Python Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg "Scikit-learn (Placeholder)")                                |
+| Tailwind CSS      | ![Tailwind CSS Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg "Tailwind CSS")                                       |
+| MongoDB           | ![MongoDB Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg "MongoDB")                                                |
 
 ## CS691 - Fall 2024 Deliverables
 
