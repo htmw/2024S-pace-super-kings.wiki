@@ -6,7 +6,7 @@
 
 An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed at giving hands-on exposure on investing for college students and young adults to fill the knowledge gap between classroom and real investing. Listening to historical market data, the platform is a place for users to test different investment strategies, looking for market dynamics, but managing virtual portfolios as well. The platform has designed to be an interactive learning sheet; through personalized investment recommendations based on machine learning algorithms and a user-friendly interface, the platform rans all of that while educating the users to be well informed when it comes to making decisions concerning their finances.
 <br />
-[Project Description as PDF]() | [Download Project Description as Word Document]()
+[Project Description as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.docx)
 ***
 
 ## Team Members
@@ -30,6 +30,20 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/4.jpg" width="250"><br />
      Ankit Mhatre<br />Machine Learning Engineer
+    </td>
+  
+  </tr>
+ <tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/5.jpg" width="250"><br />
+     Tejaswi Koppula<br />Developer 
+    </td>
+  
+  </tr>
+ <tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/6.jpg" width="250"><br />
+     Charan Raju<br />Developer
     </td>
   
   </tr>
@@ -69,24 +83,24 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ## Sprint 2
-[Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Sprint 2 Source Code]()
+[Watch Deliverable 2 Presentation Video](https://youtu.be/DHPDaMEpWLY) | [Download Presentation 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Investmate%20sprint%202.mp4)
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint%202.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint%202.pptx)
+<br />2c. [Sprint 2 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/code)
 
 ## Sprint Burndown Charts and Completed Tasks
-[Sprint 2 Completed Tasks and Stories]() | [Sprint 2 Burndown Chart]()
+[Sprint 2 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sprint%20stories.png) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Burndown%20chart.png)
 
 ## Retrospectives
-[Watch Retrospective 2]() | [Download Retrospective 2 Video]()
+[Watch Retrospective 2](https://youtu.be/OeCYGLLX7Vw) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Videos/Retrospective%202.mp4)
 
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.docx">Download Team Working Agreement as Word Document</a>
 
 Architecture/UML Diagrams
-[Conceptual Architecture Diagram]()
-[Sequence Diagram]()
+<br />[Conceptual Architecture Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Conceptual%20Diagram%20Investmate.jpeg)
+<br />[Sequence Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sequence%20Diagram.png)
 
 ***
 # Additional Project Artifacts
@@ -99,10 +113,10 @@ Architecture/UML Diagrams
 [Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
 
 ## User Stories
-[User Stories as PDF]() | [Download User Stories as Excel Workbook]()
+[User Stories as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.xlsx)
 
 ## Acceptance Criteria
-[Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+[Acceptance Criteria as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Acceptance%20Criteria.xlsx)
 
 ## Test Cases
-[Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[Test Cases as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test.xlsx)
