@@ -32,20 +32,14 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
      Ankit Mhatre<br />Machine Learning Engineer
     </td>
   
-  </tr>
- <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/5.jpg" width="250"><br />
      Tejaswi Koppula<br />Developer 
     </td>
-  
-  </tr>
- <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/6.jpg" width="250"><br />
+      <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/6.png" width="250"><br />
      Charan Raju<br />Developer
     </td>
-  
   </tr>
   <!-- Add more rows and cells as needed -->
 </table>
