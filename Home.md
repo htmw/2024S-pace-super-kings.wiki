@@ -5,7 +5,7 @@
 ## Project Description
 
 An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed at giving hands-on exposure on investing for college students and young adults to fill the knowledge gap between classroom and real investing. Listening to historical market data, the platform is a place for users to test different investment strategies, looking for market dynamics, but managing virtual portfolios as well. The platform has designed to be an interactive learning sheet; through personalized investment recommendations based on machine learning algorithms and a user-friendly interface, the platform rans all of that while educating the users to be well informed when it comes to making decisions concerning their finances.
-
+[Project Description as PDF]() | [Download Project Description as Word Document]()
 ***
 
 ## Team Members
@@ -67,13 +67,28 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+## Sprint 2
+[Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
+2a. [View Deliverable 2 Presentation Slides as PDF]()
+2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
+2e. [Sprint 2 Frontend Source Code]() | [Sprint 2 Machine Learning Source Code]()
+
+## Sprint Burndown Charts and Completed Tasks
+[Sprint 2 Completed Tasks and Stories]() | [Sprint 2 Burndown Chart]()
+
+## Retrospectives
+[Watch Retrospective 2]() | [Download Retrospective 2 Video]()
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.docx">Download Team Working Agreement as Word Document</a>
 
+Architecture/UML Diagrams
+[Conceptual Architecture Diagram]()
+[Sequence Diagram]()
 
 ***
-
+# Additional Project Artifacts
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/1.png)
@@ -81,3 +96,12 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 [Persona 2](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/2.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
+
+## User Stories
+[User Stories as PDF]() | [Download User Stories as Excel Workbook]()
+
+## Acceptance Criteria
+[Acceptance Criteria as PDF]() | [Download Acceptance Criteria as Excel Workbook]()
+
+## Test Cases
+[Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
