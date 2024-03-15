@@ -70,9 +70,9 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Sprint 2
 [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
-2a. [View Deliverable 2 Presentation Slides as PDF]()
-2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-2e. [Sprint 2 Frontend Source Code]() | [Sprint 2 Machine Learning Source Code]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
+<br />2c. [Sprint 2 Source Code]()
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 2 Completed Tasks and Stories]() | [Sprint 2 Burndown Chart]()
