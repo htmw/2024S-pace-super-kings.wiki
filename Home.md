@@ -61,7 +61,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 ## Presentations (Sprint Reviews)
 
 ### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/CS691%20CRN21669%20%20InvestMate.mp4)
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
