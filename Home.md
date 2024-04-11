@@ -56,10 +56,10 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 | MongoDB           | ![MongoDB Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg "MongoDB")                                                |
 
 ## CS691 - Fall 2024 Deliverables
-https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.docx
+
 ## Technical Paper 
 1a. [View the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.pdf)
-<br />1b. [Download the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.pdf) | [Download the Technical paper as Docx](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.docx)
+<br />1b. [Download the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.pdf) | [Download the Technical paper as Word Document](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.docx)
 
 ## Presentations (Sprint Reviews)
 
