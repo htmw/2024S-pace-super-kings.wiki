@@ -79,19 +79,19 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Sprint Burndown Charts and Completed Tasks
 
-###Sprint 2
+### Sprint 2
 [Sprint 2 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sprint%20stories.png) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Burndown%20chart.png)
 
-###Sprint 3
+### Sprint 3
 [Sprint 3 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/sprint3/sprint3_stories.png) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/sprint3/Sprint3_burndown.png)
 
 
 ## Retrospectives
 
-###Sprint 2
+### Sprint 2
 [Watch Retrospective 2](https://youtu.be/OeCYGLLX7Vw) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Videos/sprint2_retrospective.mp4)
 
-###Sprint 3
+### Sprint 3
 [Watch Retrospective 2](https://youtu.be/yYfrV_56UrM?si=hzl1fua80uzRbHfk) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Videos/sprint3_retrospective.mp4)
 
 
