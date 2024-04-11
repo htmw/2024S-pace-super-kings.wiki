@@ -58,16 +58,24 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 ## CS691 - Fall 2024 Deliverables
 
 
-### Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
+
+### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/CS691%20CRN21669%20%20InvestMate.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-## Sprint 2
+### Sprint 2
 [Watch Deliverable 2 Presentation Video](https://youtu.be/DHPDaMEpWLY) | [Download Presentation 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Investmate%20sprint%202.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint%202.pdf)
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint%202.pptx)
 <br />2c. [Sprint 2 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/code)
+
+### Sprint 3
+[Watch Deliverable 3 Presentation Video](https://youtu.be/EGlfNmV1Mss) | [Download Presentation 3 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/Sprint3.mp4)
+<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint3.pdf)
+<br />2b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/Sprint3.pptx)
+<br />2c. [Sprint 3 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/dev)
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 2 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sprint%20stories.png) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Burndown%20chart.png)
