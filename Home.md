@@ -9,35 +9,43 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 [Project Description as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.docx)
 ***
 
+
+## Project Design
+
+ <img src="https://github.com/htmw/2024S-pace-super-kings/raw/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.21.50%E2%80%AFPM.png" width="250">
+ <img src="https://github.com/htmw/2024S-pace-super-kings/raw/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.24%E2%80%AFPM.png" width="250">
+ <img src="https://github.com/htmw/2024S-pace-super-kings/blob/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.58%E2%80%AFPM.png" width="250">
+
+
 ## Team Members
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/1.jpeg" width="250"><br />
-      Venkatesh Nidumukkala<br />Project Manager
+      Venkatesh Nidumukkala<br />Backend Developer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/2.jpeg" width="250"><br />
-      Uma Maheshwari Bichinepally<br />Developer
+      Uma Maheshwari Bichinepally<br />UI/UX Engineer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/3.jpeg" width="250"><br />
-      Kilaru Mani Chandana<br />Developer
+      Kilaru Mani Chandana<br />Front End Developer
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/4.jpg" width="250"><br />
-     Ankit Mhatre<br />Machine Learning Engineer
+     Ankit Mhatre <br /><a href="mailto:ankitmhatre@hotmail.com">ankitmhatre@hotmail.com</a><br />Project manager/ML Engineer
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/5.jpg" width="250"><br />
-     Tejaswi Koppula<br />Developer 
+     Tejaswi Koppula<br />Backend Developer 
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20members/6.jpg" width="250"><br />
-     Charan Raju<br />Developer
+     Charan Raju<br />Quality A Tester
     </td>
 
   </tr>
