@@ -71,30 +71,34 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 ## Presentations (Sprint Reviews)
 
 ### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.mp4)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Sprint 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://drive.google.com/file/d/1PctVkbGPSBx--7mTPEmnhf16pDDWwZhv/view?usp=drive_link)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint1_presentation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint1_presentation.pptx)
 
 ### Sprint 2
-[Watch Deliverable 2 Presentation Video](https://youtu.be/DHPDaMEpWLY) | [Download Presentation 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint2.mp4)
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint2.pdf)
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint2.pptx)
+2. [Sprint 2 Presentation Video](https://youtu.be/Rt9aEkbRz0g) | [Download Presentation 2 Video](https://drive.google.com/file/d/1ez0z3m91jlKv9vn15UPyRkiwS9K1PmqY/view?usp=drive_link)
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint2_presentation.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint2_presentation.pptx)
 <br />2c. [Sprint 2 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/code)
 
 ### Sprint 3
-[Watch Deliverable 3 Presentation Video](https://youtu.be/EGlfNmV1Mss) | [Download Presentation 3 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/Sprint3.mp4)
-<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/Sprint3.pdf)
-<br />2b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/Sprint3.pptx)
-<br />2c. [Sprint 3 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/dev)
+3. [Sprint 3 Presentation Video](https://youtu.be/EGlfNmV1Mss) | [Download Presentation 3 Video](https://drive.google.com/file/d/1FkxfNfPyAPDLr43cg1YyGzvoiqI5UH2e/view?usp=drive_link)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint3_presentation.pdf)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint3_presentation.pptx)
+<br />3c. [Sprint 3 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/dev)
 
-## Sprint Burndown Charts and Completed Tasks
+### Sprint 4
+4. [Sprint 4 Presentation Video](https://youtu.be/-kvhJ7WhyYo) | [Download Presentation 4 Video](https://drive.google.com/file/d/1QwNsEx_lyyrBnEpiKPURYqsXOfQQ0Jil/view?usp=drive_link)
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint4_presentation.pdf)
+<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint4_presentation.pptx)
+<br />4c. [Sprint 4 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/main)
 
-### Sprint 2
-[Sprint 2 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sprint%20stories.png) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Burndown%20chart.png)
 
-### Sprint 3
-[Sprint 3 Completed Tasks and Stories](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/sprint3/sprint3_stories.png) | [Sprint 3 Burndown Chart](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/sprint3/Sprint3_burndown.png)
+## Burndown Charts 
 
+2.[Sprint 2 Burndown](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/burndown/sprint2_burndown.png)<br />
+3.[Sprint 3 Burndown](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/burndown/sprint3_burndown.png)<br />
+4.[Sprint 4 Burndown](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/burndown/sprint4_burndown.png)<br />
 
 ## Retrospectives
 
@@ -104,17 +108,16 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 
 
-
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.docx">Download Team Working Agreement as Word Document</a>
 
 ## Architecture/UML Diagrams
-[Conceptual Architecture Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/conceptual_diagram.png)
-[Sequence Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/sequence_diagram.png)
-[Class Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/class_diagram.png)
-[State Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/state_diagram.png)
-[Context Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/context_diagram.png)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/conceptual_diagram.png)<br />
+[Sequence Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/sequence_diagram.png)<br />
+[Class Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/class_diagram.png)<br />
+[State Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/state_diagram.png)<br />
+[Context Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/context_diagram.png)<br />
 
 ***
 # Additional Project Artifacts
@@ -123,10 +126,8 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 [Persona 1](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/1.png) | [Persona 2](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/2.png) | [Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
 
 ## User Stories
-[User Stories as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.xlsx)
-
-## Acceptance Criteria
-[Acceptance Criteria as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Acceptance%20Criteria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Acceptance%20Criteria.xlsx)
+[User Stories as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stories/User-Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stories/User-Stories.xlsx)
 
 ## Test Cases
-[Test Cases as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test.xlsx)
+1. [View Sprint 2 test cases](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%202.xlsx) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%202.xlsx)
+2. [View Sprint 4 test cases](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20.xlsx) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20.xlsx)
