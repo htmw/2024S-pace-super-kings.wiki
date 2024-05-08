@@ -109,19 +109,18 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-pace-super-kings/blob/main/Team%20Agreement/TEAM%20AGREEMENMT.docx">Download Team Working Agreement as Word Document</a>
 
-Architecture/UML Diagrams
-<br />[Conceptual Architecture Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Conceptual%20Diagram%20Investmate.jpeg)
-<br />[Sequence Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/Sequence%20Diagram.png)
+## Architecture/UML Diagrams
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/conceptual_diagram.png)
+[Sequence Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/sequence_diagram.png)
+[Class Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/class_diagram.png)
+[State Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/state_diagram.png)
+[Context Diagram](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Diagrams/uml/context_diagram.png)
 
 ***
 # Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/1.png)
-<br/>
-[Persona 2](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/2.png)
-<br/> 
-[Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
+[Persona 1](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/1.png) | [Persona 2](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/2.png) | [Persona 3](https://github.com/htmw/2024S-pace-super-kings/blob/main/Personas/3.png)
 
 ## User Stories
 [User Stories as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/User%20Stores.xlsx)
