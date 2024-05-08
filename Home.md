@@ -1,20 +1,14 @@
-# InvestMate - Pace University Capstone Project
+# InvestMate
 
 ***
+<img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/assets/banner.png"  />
 
 ## Project Description
 
 An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed at giving hands-on exposure on investing for college students and young adults to fill the knowledge gap between classroom and real investing. Listening to historical market data, the platform is a place for users to test different investment strategies, looking for market dynamics, but managing virtual portfolios as well. The platform has designed to be an interactive learning sheet; through personalized investment recommendations based on machine learning algorithms and a user-friendly interface, the platform rans all of that while educating the users to be well informed when it comes to making decisions concerning their finances.
-<br />
+<br /><br />
 [Project Description as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Description/Project%20Description%20-%20Pace%20Super%20Kings.docx)
 ***
-
-
-## Project Design
-
- <img src="https://github.com/htmw/2024S-pace-super-kings/raw/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.21.50%E2%80%AFPM.png" width="250">
- <img src="https://github.com/htmw/2024S-pace-super-kings/raw/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.24%E2%80%AFPM.png" width="250">
- <img src="https://github.com/htmw/2024S-pace-super-kings/blob/dev/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.58%E2%80%AFPM.png" width="250">
 
 
 ## Team Members
@@ -63,11 +57,16 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 | Tailwind CSS      | ![Tailwind CSS Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg "Tailwind CSS")                                       |
 | MongoDB           | ![MongoDB Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg "MongoDB")                                                |
 
-## CS691 - Fall 2024 Deliverables
+# Final Artifacts
+
+## Final Project MVP Demo
+
+[Watch the video on Youtube](https://youtu.be/Q6oqNaJAx1s) | [Download from Github](https://github.com/htmw/2024S-pace-super-kings/raw/main/Demo/demo.mp4) <br /> [Download low-res from Google drive](https://drive.google.com/file/d/15G32uDlepDFK7Y3l25944kGQ5n3xPiOQ/view?usp=drive_link) | [Download high-res from Google drive](https://drive.google.com/file/d/1uZASH_Euh1Ej5h4x5Amc9w2U7HjLvHqj/view?usp=sharing)
+
 
 ## Technical Paper 
-1a. [View the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.pdf)
-<br />1b. [Download the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.pdf) | [Download the Technical paper as Word Document](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/Technical%20Paper/Investmate%20-Technical%20Paper.docx)
+1a. [View the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Technical%20Paper/v1/Investmate%20-Technical%20Paper.pdf)
+<br />1b. [Download the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Technical%20Paper/v1/Investmate%20-Technical%20Paper.pdf) | [Download the Technical paper as Word Document](https://github.com/htmw/2024S-pace-super-kings/raw/main/Technical%20Paper/v1/Investmate%20-Technical%20Paper.docx)
 
 ## Presentations (Sprint Reviews)
 
