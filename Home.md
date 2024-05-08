@@ -98,11 +98,9 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Retrospectives
 
-### Sprint 2
-[Watch Retrospective 2](https://youtu.be/OeCYGLLX7Vw) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Videos/sprint2_retrospective.mp4)
-
-### Sprint 3
-[Watch Retrospective 2](https://youtu.be/yYfrV_56UrM?si=hzl1fua80uzRbHfk) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/blob/main/Videos/sprint3_retrospective.mp4)
+2. [Watch Retrospective 2](https://youtu.be/k7hNg7JUUhY) | [Download Retrospective 2 Video](https://drive.google.com/file/d/1a8TL9i0XqiHFOPapiZP45PuVtDBlnZSL/view?usp=drive_link)
+3. [Watch Retrospective 3](https://youtu.be/yYfrV_56UrM) | [Download Retrospective 3 Video](https://drive.google.com/file/d/1My1gEe_W2StbpjQrWSK72XyfrPCWTZ7i/view?usp=drive_link)
+4. [Watch Retrospective 4](https://youtu.be/STfl9H6V--I) | [Download Retrospective 4 Video](https://drive.google.com/file/d/1PBATlHddPbVMmKce8iCRsNvez8F11k9W/view?usp=drive_link)
 
 
 
