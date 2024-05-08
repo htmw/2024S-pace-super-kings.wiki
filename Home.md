@@ -67,7 +67,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Deployment manual
 1a. [View the Deployment manual as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/deployment_manual/Deployment%20manual_investmate.pdf)
-<br />1b. [Download the Deployment manual as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/deployment_manual/Deployment%20manual_investmate.pdf) | [Download the Deployment manual as Word Document](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/deployment_manual/Deployment%20manual_investmate.docx)
+<br />1b. [Download the Deployment manual as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/deployment_manual/Deployment%20manual_investmate.pdf) | [Download the Deployment manual as Word Document](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/deployment_manual/Deployment%20manual_investmate.docx)
 
 ## Technical Paper 
 1a. [View the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Technical%20Paper/v1/Investmate%20-Technical%20Paper.pdf)
