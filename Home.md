@@ -61,10 +61,13 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Final Project MVP Demo
 [LIVE](https://investmatefinance.tech) <br />
-[API DOCUMENTATION](https://documenter.getpostman.com/view/25999706/2sA3JDgQoJ) <br /><br /><br />
+[API DOCUMENTATION](https://documenter.getpostman.com/view/25999706/2sA3JDgQoJ) <br />
 
-[Watch the video on Youtube](https://youtu.be/Q6oqNaJAx1s) | [Download from Github](https://github.com/htmw/2024S-pace-super-kings/raw/main/Demo/demo.mp4) <br /> [Download low-res from Google drive](https://drive.google.com/file/d/15G32uDlepDFK7Y3l25944kGQ5n3xPiOQ/view?usp=drive_link) | [Download high-res from Google drive](https://drive.google.com/file/d/1uZASH_Euh1Ej5h4x5Amc9w2U7HjLvHqj/view?usp=sharing)
+[Watch the video on Youtube](https://youtu.be/Q6oqNaJAx1s) | [Download from Github](https://github.com/htmw/2024S-pace-super-kings/raw/main/Demo/demo.mp4) <br /> | [Download high-res from Google drive - Optional](https://drive.google.com/file/d/1uZASH_Euh1Ej5h4x5Amc9w2U7HjLvHqj/view?usp=sharing)
 
+## Deployment manual
+1a. [View the Deployment manual as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/deployment_manual/Deployment%20manual_investmate.pdf)
+<br />1b. [Download the Deployment manual as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Documentation/deployment_manual/Deployment%20manual_investmate.pdf) | [Download the Deployment manual as Word Document](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/deployment_manual/Deployment%20manual_investmate.docx)
 
 ## Technical Paper 
 1a. [View the Technical paper as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Technical%20Paper/v1/Investmate%20-Technical%20Paper.pdf)
@@ -73,26 +76,26 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 ## Presentations (Sprint Reviews)
 
 ### Sprint 1
-1. [Sprint 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://drive.google.com/file/d/1PctVkbGPSBx--7mTPEmnhf16pDDWwZhv/view?usp=drive_link)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint1_presentation.pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint1_presentation.pptx)
+1. [Sprint 1 Presentation Video](https://youtu.be/GGM-g-8Qsfw) | [Download Presentation 1 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint1.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/pdf/Sprint1_presentation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/ppt/Sprint1_presentation.pptx)
 
 ### Sprint 2
-2. [Sprint 2 Presentation Video](https://youtu.be/Rt9aEkbRz0g) | [Download Presentation 2 Video](https://drive.google.com/file/d/1ez0z3m91jlKv9vn15UPyRkiwS9K1PmqY/view?usp=drive_link)
+2. [Sprint 2 Presentation Video](https://youtu.be/Rt9aEkbRz0g) | [Download Presentation 2 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint2.mp4)
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint2_presentation.pdf)
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint2_presentation.pptx)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/ppt/Sprint2_presentation.pptx)
 <br />2c. [Sprint 2 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/code)
 
 ### Sprint 3
-3. [Sprint 3 Presentation Video](https://youtu.be/EGlfNmV1Mss) | [Download Presentation 3 Video](https://drive.google.com/file/d/1FkxfNfPyAPDLr43cg1YyGzvoiqI5UH2e/view?usp=drive_link)
+3. [Sprint 3 Presentation Video](https://youtu.be/EGlfNmV1Mss) | [Download Presentation 3 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint3.mp4)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint3_presentation.pdf)
-<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint3_presentation.pptx)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/ppt/Sprint3_presentation.pptx)
 <br />3c. [Sprint 3 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/dev)
 
 ### Sprint 4
-4. [Sprint 4 Presentation Video](https://youtu.be/-kvhJ7WhyYo) | [Download Presentation 4 Video](https://drive.google.com/file/d/1QwNsEx_lyyrBnEpiKPURYqsXOfQQ0Jil/view?usp=drive_link)
+4. [Sprint 4 Presentation Video](https://youtu.be/-kvhJ7WhyYo) | [Download Presentation 4 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint4.mp4)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint4_presentation.pdf)
-<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/ppt/Sprint4_presentation.pptx)
+<br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/ppt/Sprint4_presentation.pptx)
 <br />4c. [Sprint 4 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/main)
 
 
@@ -104,9 +107,9 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Retrospectives
 
-2. [Watch Retrospective 2](https://youtu.be/k7hNg7JUUhY) | [Download Retrospective 2 Video](https://drive.google.com/file/d/1a8TL9i0XqiHFOPapiZP45PuVtDBlnZSL/view?usp=drive_link)
-3. [Watch Retrospective 3](https://youtu.be/yYfrV_56UrM) | [Download Retrospective 3 Video](https://drive.google.com/file/d/1My1gEe_W2StbpjQrWSK72XyfrPCWTZ7i/view?usp=drive_link)
-4. [Watch Retrospective 4](https://youtu.be/STfl9H6V--I) | [Download Retrospective 4 Video](https://drive.google.com/file/d/1PBATlHddPbVMmKce8iCRsNvez8F11k9W/view?usp=drive_link)
+2. [Watch Retrospective 2](https://youtu.be/k7hNg7JUUhY) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Retrospective/video/sprint2_retrospective.mp4)
+3. [Watch Retrospective 3](https://youtu.be/yYfrV_56UrM) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Retrospective/video/sprint3_retrospective.mp4)
+4. [Watch Retrospective 4](https://youtu.be/STfl9H6V--I) | [Download Retrospective 4 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Retrospective/video/sprint4_retrospective.mp4)
 
 
 
