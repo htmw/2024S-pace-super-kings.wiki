@@ -93,7 +93,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 <br />3c. [Sprint 3 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/dev)
 
 ### Sprint 4
-4. [Sprint 4 Presentation Video](https://youtu.be/-kvhJ7WhyYo) | [Download Presentation 4 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint4.mp4)
+4. [Sprint 4 Presentation Video](https://youtu.be/-3b90lwkCXI) | [Download Presentation 4 Video](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/videos/Sprint4.mp4)
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Slides/pdf/Sprint4_presentation.pdf)
 <br />4b. [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-pace-super-kings/raw/main/Slides/ppt/Sprint4_presentation.pptx)
 <br />4c. [Sprint 4 Source Code](https://github.com/htmw/2024S-pace-super-kings/tree/main)
