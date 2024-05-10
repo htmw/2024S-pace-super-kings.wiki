@@ -47,7 +47,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 </table>
 
 ***
-| Technology        | Logo                                                                                                                                                               |
+| Technology        | Logo
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | AWS               | ![AWS Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg "AWS")                                    |
 | Docker            | ![Docker Logo](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg "Docker")                                                    |
@@ -63,6 +63,14 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 [LIVE](https://investmatefinance.tech) <br />
 [API DOCUMENTATION](https://documenter.getpostman.com/view/25999706/2sA3JDgQoJ) <br />
 
+## Project Design
+
+<img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.21.50%E2%80%AFPM.png" width="300" />
+<img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.06%E2%80%AFPM.png" width="300" />
+<img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.24%E2%80%AFPM.png"  width="300" />
+<img src="https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Project%20Design/Screenshot%202024-04-16%20at%207.22.58%E2%80%AFPM.png"  width="300"/>
+
+## Project Demo
 [Watch the video on Youtube](https://youtu.be/Q6oqNaJAx1s) | [Download from Github](https://github.com/htmw/2024S-pace-super-kings/raw/main/Demo/demo.mp4) <br /> | [Download high-res from Google drive - Optional](https://drive.google.com/file/d/1uZASH_Euh1Ej5h4x5Amc9w2U7HjLvHqj/view?usp=sharing)
 
 ## Deployment manual
