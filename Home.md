@@ -61,7 +61,7 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Final Project MVP Demo
 [LIVE](https://investmatefinance.tech) <br />
-[API DOCUMENTATION](https://documenter.getpostman.com/view/25999706/2sA3JDgQoJ) <br />
+[API DOCUMENTATION](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/api_documentation/API%20documentationPDF.pdf) <br />
 
 ## Project Design
 
