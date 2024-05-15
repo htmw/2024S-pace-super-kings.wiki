@@ -143,4 +143,4 @@ An AI-Powered Investment Portfolio Assistant is a web-based tutorial tool aimed 
 
 ## Test Cases
 1. [View Sprint 2 test cases](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%202.xlsx) | [Download Test Cases as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%202.pdf)
-2. [View Sprint 4 test cases](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20.xlsx) | [Download Test Cases as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20%20.pdf)
+2. [View Sprint 4 test cases](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20.xlsx) | [Download Test Cases as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/Test%20cases/Test%20Cases%20-%20Sprint%204%20%20.pdf) | [Download Sprint 4 Completed tasks as PDF](https://github.com/htmw/2024S-pace-super-kings/blob/main/Documentation/sprint%204%20completed%20tasks.pdf)
